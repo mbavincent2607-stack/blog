@@ -4,10 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projets — Martin Vincent</title>
-  <meta name="description" content="Quatre projets de BTS SIO racontés par ce qui a coincé : portfolio, PowerShell, projet SQL/Python, Docker." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <meta name="description" content="Quatre projets de BTS SIO : ce site, des scripts PowerShell, un projet SQL et Python, et du Docker." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -17,7 +14,7 @@
     <div class="page row">
       <a class="name" href="index.html">Martin Vincent</a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html">Carnet</a>
+        <a href="index.html">Accueil</a>
         <a href="competences.html">Compétences</a>
         <a href="projets.html" aria-current="page">Projets</a>
         <a href="veille.html">Veille</a>
@@ -29,53 +26,53 @@
   <main id="contenu" class="page">
 
     <section class="opening">
-      <p class="dateline">Projets · quatre fiches</p>
-      <h1>Ce que j'ai construit,<br /><em>et surtout ce qui a coincé.</em></h1>
-      <p class="chapeau">Un projet réussi du premier coup ne m'a jamais rien appris. La rubrique en bas de chaque fiche est la seule qui m'intéresse vraiment.</p>
+      <p class="dateline">Quatre projets</p>
+      <h1>Quatre projets et ce qui n'a pas marché du premier coup.</h1>
+      <p class="chapeau">J'ai surtout retenu les moments où je me suis trompé. C'est là que j'ai appris quelque chose, et c'est aussi ce qui m'a le plus servi en stage.</p>
     </section>
 
     <section>
       <article class="fiche">
         <p class="statut">En ligne · HTML / CSS</p>
         <h3>Ce site, écrit à la main</h3>
-        <p>Deux fichiers par page, aucun framework, aucune dépendance : ce que je pousse sur GitHub est exactement ce qui s'affiche. C'est aussi le premier projet où je me suis demandé « et si quelqu'un d'autre doit reprendre ça ? ».</p>
-        <p class="lesson"><b>Ce que je referais autrement</b>Écrire les textes avant le CSS. On met en page ce qu'on a compris, pas l'inverse — et on s'aperçoit plus vite qu'une phrase ne tient pas debout.</p>
+        <p>Le site est fait de fichiers HTML et d'une feuille de style. Il n'y a ni framework ni outil de génération : ce que je mets sur GitHub est exactement ce que vous voyez.</p>
+        <p class="lesson"><b>Ce que je changerais</b>Écrire les textes avant de m'occuper du design. On met en page des idées claires, pas l'inverse, et on s'aperçoit plus vite qu'une phrase ne tient pas debout.</p>
         <p><a href="https://github.com/mbavincent2607-stack/blog">Voir le code</a></p>
       </article>
 
       <article class="fiche">
         <p class="statut">Rendu en formation · PowerShell</p>
         <h3>Scripts d'administration des comptes</h3>
-        <p>Un script interactif qui demande les informations, vérifie ce qu'on lui donne, puis crée le compte dans l'Active Directory. L'idée était de supprimer la saisie manuelle, pas de la rendre plus jolie.</p>
-        <p class="lesson"><b>Ce qui a coincé</b>Les homonymes, les noms composés, et les gens qui tapent « oui » au lieu de « O ». Un tiers du code sert à traiter des cas que je n'avais pas imaginés.</p>
+        <p>Un script qui demande les informations, vérifie ce qu'on lui donne, puis crée le compte dans l'Active Directory. Le but était de supprimer la saisie manuelle.</p>
+        <p class="lesson"><b>Ce qui a coincé</b>Les homonymes, les noms composés et les gens qui tapent « oui » au lieu de « O ». Une bonne partie du code sert à traiter des cas auxquels je n'avais pas pensé.</p>
         <p><a href="mailto:mvincent@la-joliverie.com?subject=Scripts%20PowerShell">Demander le dossier</a></p>
       </article>
 
       <article class="fiche">
         <p class="statut">Projet d'équipe · PowerShell / Python / SQL</p>
-        <h3>Gestion automatisée et sécurisée des utilisateurs</h3>
-        <p>Base MySQL, scripts de création et d'extraction, machine virtuelle intégrée au domaine, informations récupérées depuis l'Active Directory. Trois langages, un seul objet d'étude : l'utilisateur.</p>
-        <p class="lesson"><b>Ce qui a coincé</b>Faire dialoguer trois langages qui n'ont pas été pensés ensemble, et se mettre d'accord à deux sur la structure des données avant d'écrire la première ligne.</p>
+        <h3>Gestion automatisée des utilisateurs</h3>
+        <p>Une base MySQL, des scripts pour créer et extraire des comptes, une machine virtuelle dans le domaine et des informations récupérées dans l'Active Directory. C'était un projet à deux.</p>
+        <p class="lesson"><b>Ce qui a coincé</b>Faire parler trois langages qui n'ont pas été pensés ensemble, et se mettre d'accord sur la structure des données avant d'écrire la première ligne.</p>
         <p><a href="mailto:mvincent@la-joliverie.com?subject=Projet%20gestion%20des%20utilisateurs">Demander le dossier</a></p>
       </article>
 
       <article class="fiche">
         <p class="statut">En cours · Docker</p>
         <h3>Conteneurs et répartition de charge</h3>
-        <p>Images, conteneurs, puis plusieurs instances derrière une répartition de charge. Le sujet du moment, et celui qui me prend le plus de temps pour le moins de lignes.</p>
-        <p class="lesson"><b>Ce qui a coincé</b>Comprendre qu'un conteneur ne garde rien. J'ai perdu une soirée à chercher une configuration qui avait disparu avec l'instance précédente.</p>
+        <p>Je travaille sur les images et les conteneurs, avec plusieurs instances derrière une répartition de charge. C'est le sujet sur lequel je passe le plus de temps pour le moins de lignes.</p>
+        <p class="lesson"><b>Ce qui a coincé</b>J'ai perdu une soirée à chercher une configuration qui avait disparu avec le conteneur précédent. Un conteneur ne garde rien, il fallait un volume.</p>
         <p><a href="mailto:mvincent@la-joliverie.com?subject=Projet%20Docker">En savoir plus</a></p>
       </article>
 
-      <p class="chapeau" style="margin-top: 1.5rem;">Tous les dossiers ne sont pas publics : certains contiennent des noms d'utilisateurs et des configurations internes. Demandez, je les envoie.</p>
+      <p class="chapeau" style="margin-top: 1.5rem;">Les dossiers complets ne sont pas publics, parce qu'ils contiennent des noms d'utilisateurs et des configurations internes. Je peux les envoyer par mail.</p>
     </section>
 
   </main>
 
   <footer class="page">
     <div class="foot">
-      <p>© 2025—2027 Martin Vincent · un fichier HTML, une feuille de style, un dépôt GitHub.</p>
-      <p><a href="https://github.com/mbavincent2607-stack/blog">code source</a></p>
+      <p>© 2025-2027 Martin Vincent</p>
+      <p><a href="https://github.com/mbavincent2607-stack/blog">Code source sur GitHub</a></p>
     </div>
   </footer>
 </body>
