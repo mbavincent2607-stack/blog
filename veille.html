@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Veille technologique — Martin Vincent</title>
-  <meta name="description" content="Ma veille sur les réseaux et la cybersécurité avec Google Alerts : les réglages que j'utilise, mes requêtes et les articles que j'ai retenus." />
+  <meta name="description" content="Ma veille avec Google Alerts : une panne réseau chez Orange et un leurre de Resecurity, avec ce que j'en retiens." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -27,64 +27,55 @@
 
     <section class="opening">
       <p class="dateline">Veille technologique · réseaux et cybersécurité</p>
-      <h1>Ma veille sur les réseaux et la cybersécurité.</h1>
-      <p class="chapeau">Je suis l'actualité avec Google Alerts. C'est gratuit, ça arrive tout seul dans ma boîte mail et ça me prend une dizaine de minutes par jour. Je lis seulement ce qui concerne les réseaux et la cybersécurité, parce que c'est le domaine que je veux approfondir.</p>
+      <h1>Un peu de réseau, un peu de cybersécurité.</h1>
+      <p class="chapeau">Je fais ma veille avec Google Alerts. C'est gratuit, ça arrive dans ma boîte mail et il n'y a rien à installer. Je surveille deux thèmes : les réseaux et la cybersécurité, parce que c'est là que je veux travailler plus tard.</p>
     </section>
 
     <section>
-      <h2 class="label">Comment je fais</h2>
+      <h2 class="label">Comment je m'y prends</h2>
       <ol class="alerts">
-        <li>Je vais sur <a href="https://www.google.com/alerts">google.com/alerts</a>, connecté à mon compte Google.</li>
-        <li>J'écris les mots-clés à surveiller et je clique sur « Afficher les options » pour régler l'alerte.</li>
-        <li>Je choisis la fréquence : une fois par jour. « Au fur et à mesure » remplit la boîte mail pour rien.</li>
-        <li>Je mets les sources sur « Actualités » en français, pour éviter les blogs sans relecture.</li>
-        <li>Je laisse « Les meilleurs résultats » plutôt que « Tous les résultats », sinon je passe mon temps à trier.</li>
-        <li>Je clique sur « Créer l'alerte ». Elle est ensuite modifiable ou supprimable à tout moment.</li>
+        <li>Je vais sur <a href="https://www.google.com/alerts">google.com/alerts</a> avec mon compte Google, et je tape les mots-clés.</li>
+        <li>Avant de valider, je clique sur « Afficher les options ». C'est là que tout se règle.</li>
+        <li>Je choisis « une fois par jour ». Quand j'avais mis le temps réel, je recevais quarante mails par jour et je ne les lisais plus.</li>
+        <li>Je mets les sources sur « Actualités », en français. Sinon je tombe sur des blogs qui recopient les autres.</li>
+        <li>Je garde « Les meilleurs résultats ». Avec « Tous les résultats », je passais mon temps à trier des articles hors sujet.</li>
+        <li>Je clique sur « Créer l'alerte ». Après, on peut la modifier ou la supprimer quand on veut.</li>
       </ol>
-      <p>Il est aussi possible de recevoir une alerte dans un lecteur de flux RSS au lieu de l'email. Je ne m'en sers pas : le mail me suffit, et je préfère garder les flux RSS pour les sites spécialisés.</p>
 
-      <h2 class="label">Mes requêtes</h2>
-      <p>Une alerte fonctionne comme une recherche Google. Les guillemets servent à chercher une expression exacte, <code>OR</code> à chercher l'un ou l'autre mot et le signe moins à écarter un terme.</p>
+      <h2 class="label">Mes alertes</h2>
+      <p>Une alerte fonctionne comme une recherche Google : les guillemets cherchent une expression exacte, <code>OR</code> cherche l'un ou l'autre mot, et le signe moins écarte un terme.</p>
       <ul class="queries">
-        <li><code>"faille critique"</code> pour les vulnérabilités qui demandent une mise à jour rapide</li>
+        <li><code>"faille critique"</code> pour les failles qui demandent une mise à jour rapide</li>
         <li><code>ransomware hôpital</code> pour les attaques contre les services publics</li>
-        <li><code>"Cisco IOS XE" faille</code> pour les équipements réseau que je manipule en cours</li>
+        <li><code>"Cisco IOS XE" faille</code> pour les équipements qu'on manipule en cours</li>
         <li><code>"déni de service" OR DDoS</code> pour les attaques qui visent la disponibilité</li>
         <li><code>ANSSI alerte</code> pour les avis officiels en France</li>
-        <li><code>"fuite de données" entreprise</code> pour les incidents avec des données personnelles</li>
+        <li><code>panne opérateur réseau</code> pour les incidents d'infrastructure</li>
       </ul>
-      <p>Google Alerts ne comprend pas le contexte. Il remonte parfois des articles qui n'ont rien à voir, donc je trie moi-même. Je complète avec les flux RSS de sites spécialisés, par exemple celui de la rubrique cybersécurité du Monde Informatique.</p>
+      <p>Il faut trier, par contre. Google Alerts ne comprend pas le contexte et remonte parfois n'importe quoi. Je complète avec les flux RSS de sites spécialisés, comme la rubrique cybersécurité du Monde Informatique.</p>
     </section>
 
     <section>
-      <h2 class="label">Ce que j'ai lu récemment</h2>
+      <h2 class="label">Mes deux articles</h2>
+
+      <article class="fiche">
+        <p class="statut">Réseau · 26 octobre 2026</p>
+        <h3>La panne Orange du 21 octobre venait d'un bug dans le cœur de réseau</h3>
+        <p>Le 21 octobre 2026, le réseau mobile d'Orange est tombé au niveau national. L'opérateur a expliqué que le problème venait d'un bug logiciel sur un équipement Nokia du nouveau cœur de réseau. Le plus embêtant, c'est que les systèmes de secours ont été touchés en même temps.</p>
+        <p class="lesson"><b>Ce que j'en retiens</b>En cours, on nous répète qu'il faut de la redondance. Là, elle n'a servi à rien, parce que le défaut était présent des deux côtés. C'est la première fois que je vois un exemple aussi clair : dupliquer un équipement ne sert à rien si les deux ont le même bug.</p>
+        <p><a href="https://www.zdnet.fr/actualites/panne-orange-du-21-octobre-un-bug-nokia-a-paralyse-le-coeur-de-reseau-et-ses-secours-506524.htm" target="_blank" rel="noopener">Lire l'article</a></p>
+      </article>
 
       <article class="fiche">
         <p class="statut">Cybersécurité</p>
         <h3>Resecurity piège des cybercriminels avec de fausses données</h3>
-        <p>Des attaquants pensaient avoir piraté l'entreprise Resecurity. Ils étaient en fait dans un faux système, avec de fausses données, et ils y sont restés assez longtemps pour y croire.</p>
-        <p class="lesson"><b>Ce que j'en retiens</b>Bloquer une attaque est une chose, occuper l'attaquant en est une autre. C'est la logique du pot de miel, et ça montre que la détection compte autant que le pare-feu.</p>
+        <p>Des attaquants pensaient avoir piraté l'entreprise Resecurity. En réalité, ils étaient dans un faux système rempli de fausses données, et ils y sont restés assez longtemps pour y croire. L'entreprise les a laissés faire pour voir comment ils travaillaient.</p>
+        <p class="lesson"><b>Ce que j'en retiens</b>On parle toujours de bloquer une attaque. Là, le but était plutôt de l'occuper et de l'observer. Ça montre que la détection et la surveillance comptent autant que le pare-feu, et c'est un côté de la sécurité que je connaissais mal.</p>
         <p><a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/2026-01-08-resecurity-piege-des-cybercriminels-avec-des-donnees-synthetiques" target="_blank" rel="noopener">Lire l'article</a></p>
       </article>
 
-      <article class="fiche">
-        <p class="statut">Cybersécurité · réseaux industriels</p>
-        <h3>L'Établissement français du sang touché par une cyberattaque</h3>
-        <p>Une attaque visant un prestataire a modifié à distance les paramètres de chambres froides sur trois sites de l'EFS. Les seuils de température et de dégivrage avaient été changés. Aucun produit sanguin n'a été perdu.</p>
-        <p class="lesson"><b>Ce que j'en retiens</b>Le point d'entrée n'était pas le système d'information classique mais un accès prestataire vers des équipements de supervision. Ça rejoint ce qu'on voit en cours : un réseau industriel doit être séparé du reste, et les accès distants des fournisseurs doivent être contrôlés.</p>
-        <p><a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/2026-11-06-l-etablissement-francais-du-sang-touche-par-une-cyberattaque" target="_blank" rel="noopener">Lire l'article</a></p>
-      </article>
-
-      <article class="fiche">
-        <p class="statut">Cybersécurité</p>
-        <h3>La Banque Delubac déjoue une fraude mais subit une fuite de données</h3>
-        <p>La banque a détecté une intrusion dans ses systèmes le 20 novembre 2026. Les attaquants ont tenté des opérations financières frauduleuses, sans succès, mais une partie des données clients a fuité.</p>
-        <p class="lesson"><b>Ce que j'en retiens</b>Une intrusion peut être arrêtée sans que tout soit réglé. Ici, la fraude a échoué mais les données étaient déjà sorties. C'est pour ça qu'il faut surveiller les accès, pas seulement les paiements.</p>
-        <p><a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-banque-delubac-cie-dejoue-une-tentative-de-fraude-mais-subit-une-fuite-de-donnees" target="_blank" rel="noopener">Lire l'article</a></p>
-      </article>
-
       <h2 class="label">Ma règle</h2>
-      <p class="chapeau">Deux ou trois articles par semaine, pas plus. Je note ce que j'en retiens ici, et si je n'ai rien à écrire, c'est que l'article ne m'a rien apporté.</p>
+      <p class="chapeau">Deux ou trois articles par semaine, pas plus. Je note ce que j'en retiens ici. Si je n'ai rien à écrire, c'est que l'article ne m'a rien apporté.</p>
     </section>
 
   </main>
