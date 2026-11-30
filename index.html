@@ -3,12 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Martin Vincent — carnet de bord</title>
-  <meta name="description" content="Carnet de Martin Vincent, étudiant en BTS SIO : ce que je fais, ce que je rate, ce que je retiens." />
+  <title>Martin Vincent — blog</title>
+  <meta name="description" content="Le blog de Martin Vincent, étudiant en BTS SIO à La Joliverie : stages, compétences, projets et veille sur les réseaux et la cybersécurité." />
   <meta name="author" content="Martin Vincent" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -18,7 +15,7 @@
     <div class="page row">
       <a class="name" href="index.html">Martin Vincent</a>
       <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html" aria-current="page">Carnet</a>
+        <a href="index.html" aria-current="page">Accueil</a>
         <a href="competences.html">Compétences</a>
         <a href="projets.html">Projets</a>
         <a href="veille.html">Veille</a>
@@ -30,38 +27,38 @@
   <main id="contenu" class="page">
 
     <section class="opening">
-      <p class="dateline">Saint-Sébastien-sur-Loire · BTS SIO · 2025—2027</p>
-      <h1>Je répare des réseaux,<br /><em>et parfois j'apprends pourquoi ils tombaient.</em></h1>
-      <p class="chapeau">Je m'appelle Martin Vincent, j'ai 19 ans. Ce site n'est pas un CV en ligne : c'est l'endroit où je note ce que je comprends, stage après stage, et où je garde aussi ce que je n'ai pas compris du premier coup.</p>
+      <p class="dateline">Saint-Sébastien-sur-Loire · BTS SIO · 2025-2027</p>
+      <h1>Étudiant en BTS SIO, orienté réseaux et cybersécurité.</h1>
+      <p class="chapeau">Je m'appelle Martin Vincent, j'ai 19 ans et je suis en première année à La Joliverie. J'utilise ce site pour garder une trace de ce que je fais en cours et en stage, et pour expliquer avec mes mots ce que j'ai compris. Je préfère écrire des choses simples et vraies plutôt que de recopier des définitions.</p>
     </section>
 
     <section id="journal">
-      <h2 class="label">Journal</h2>
+      <h2 class="label">Mes stages</h2>
 
       <article class="entry">
-        <p class="when">Mai — juin 2022<span>Proginov</span></p>
+        <p class="when">Mai - juin 2022<span>Proginov</span></p>
         <div>
-          <h3>Un ticket, ce n'est pas de la paperasse</h3>
-          <p>C'était mon premier vrai stage. Tests de fibre optique, téléphones Cisco à configurer, et la saisie des incidents dans la GRC. Je trouvais cette dernière partie franchement ingrate.</p>
-          <p>Puis un technicien a retrouvé une panne en relisant deux tickets de la semaine d'avant : même symptôme, même armoire. <mark>Le ticket n'était pas de la paperasse, c'était un indice.</mark> Je remplis les champs un peu différemment depuis.</p>
+          <h3>Mon premier stage</h3>
+          <p>C'était mon premier stage, chez Proginov. Je testais des fibres optiques, je configurais des téléphones Cisco et je saisissais les incidents dans la GRC. La saisie, c'était la partie que j'aimais le moins, parce que ça ressemblait à de l'administratif.</p>
+          <p>Un jour, un technicien a retrouvé une panne en relisant deux tickets de la semaine d'avant. C'était le même symptôme et la même armoire. Depuis, je remplis les tickets avec plus de soin, en me disant que quelqu'un va peut-être les relire dans une semaine.</p>
         </div>
       </article>
 
       <article class="entry">
-        <p class="when">Janvier — février 2024<span>AEFE</span></p>
+        <p class="when">Janvier - février 2024<span>AEFE</span></p>
         <div>
-          <h3>PowerShell m'a appris l'humilité</h3>
-          <p>Créer des comptes dans l'Active Directory à la main, c'est long ; en script, c'est rapide. Rapide, c'est justement le problème. Mon premier lancement a produit des comptes presque corrects, ce qui est pire que des comptes faux.</p>
-          <p>Depuis, je fais un compte, puis cinq, puis le reste. Et avant toute commande qui modifie quelque chose, je regarde ce qu'elle ferait : <code>-WhatIf</code> existe pour ça.</p>
+          <h3>PowerShell et les comptes Active Directory</h3>
+          <p>À l'AEFE, je devais créer des comptes dans l'Active Directory. À la main, c'est long, alors j'ai écrit un script PowerShell. Mon premier essai a créé des comptes à moitié corrects, et c'était plus embêtant que s'ils avaient été complètement faux, parce qu'il fallait tout vérifier un par un.</p>
+          <p>Maintenant je teste sur un compte, puis sur cinq, puis sur le reste. Et je lance les commandes avec <code>-WhatIf</code> avant, pour voir ce qu'elles feraient sans rien modifier.</p>
         </div>
       </article>
 
       <article class="entry">
         <p class="when">Février 2024<span>Ozanam</span></p>
         <div>
-          <h3>Le réseau de quelqu'un d'autre</h3>
-          <p>Assistance aux utilisateurs, VLANs sur un contrôleur Unify, serveur DHCP, DNS, pare-feu. Personne ne m'avait prévenu : le plus dur n'est pas de configurer, c'est de ne pas casser le travail des autres pendant qu'on configure.</p>
-          <p>Un VLAN mal nommé, une règle dont plus personne ne se souvient : on demande avant de « nettoyer ». C'est la seule règle que je me suis donnée et que je n'ai pas encore eu envie d'enfreindre.</p>
+          <h3>Le réseau d'une entreprise n'est pas le mien</h3>
+          <p>Chez Ozanam, je faisais de l'assistance aux utilisateurs et de la configuration réseau : des VLANs sur un contrôleur Unify, un serveur DHCP, du DNS et un pare-feu. Le plus difficile n'était pas de configurer, mais de ne pas déranger le travail des autres.</p>
+          <p>J'ai appris à demander avant de renommer un VLAN ou de supprimer une règle, même quand elle me semblait inutile. Il y a souvent une raison qu'on ne connaît pas encore.</p>
         </div>
       </article>
     </section>
@@ -70,19 +67,19 @@
       <h2 class="label">En ce moment</h2>
       <ul class="now-list">
         <li><span>Études</span> Première année de BTS SIO à La Joliverie.</li>
-        <li><span>Projet</span> Docker et répartition de charge entre conteneurs.</li>
-        <li><span>Lecture</span> Deux articles de veille par semaine, pas plus : au-delà, je survole.</li>
-        <li><span>Objectif</span> Tenir un plan d'adressage propre du premier coup, sans repasser derrière moi.</li>
+        <li><span>Projet</span> Docker, avec plusieurs conteneurs derrière une répartition de charge.</li>
+        <li><span>Veille</span> Des alertes Google sur les réseaux et la cybersécurité, deux ou trois articles par semaine.</li>
+        <li><span>Objectif</span> Réussir un plan d'adressage propre du premier coup, sans devoir tout reprendre.</li>
       </ul>
     </section>
 
     <section id="contact">
-      <h2 class="label">Me joindre</h2>
+      <h2 class="label">Me contacter</h2>
       <div class="contact-lines">
-        <p><span>Email</span> <a href="mailto:mvincent@la-joliverie.com">mvincent@la-joliverie.com</a> — je réponds en général le soir.</p>
-        <p><span>LinkedIn</span> <a href="https://www.linkedin.com/in/martin-vincent-b1364b30a/" rel="me">martin-vincent</a> — pour le réseau, au sens propre comme au figuré.</p>
-        <p><span>CV</span> <a href="CV%20Martin%20VINCENT.pdf">la version PDF</a> — une page, celle que j'envoie aux entreprises.</p>
-        <p><span>Téléphone</span> sur demande. Pas question de l'écrire en clair sur une page publique.</p>
+        <p><span>Email</span> <a href="mailto:mvincent@la-joliverie.com">mvincent@la-joliverie.com</a>. Je réponds en général le soir.</p>
+        <p><span>LinkedIn</span> <a href="https://www.linkedin.com/in/martin-vincent-b1364b30a/" rel="me">martin-vincent</a></p>
+        <p><span>CV</span> <a href="CV%20Martin%20VINCENT.pdf">la version PDF</a>, une page.</p>
+        <p><span>Téléphone</span> sur demande. Je préfère ne pas l'écrire sur une page publique.</p>
       </div>
     </section>
 
@@ -90,8 +87,8 @@
 
   <footer class="page">
     <div class="foot">
-      <p>© 2025—2027 Martin Vincent · un fichier HTML, une feuille de style, un dépôt GitHub.</p>
-      <p><a href="https://github.com/mbavincent2607-stack/blog">code source</a></p>
+      <p>© 2025-2027 Martin Vincent</p>
+      <p><a href="https://github.com/mbavincent2607-stack/blog">Code source sur GitHub</a></p>
     </div>
   </footer>
 </body>
