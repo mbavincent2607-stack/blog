@@ -4,100 +4,88 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Compétences — Martin Vincent</title>
-  <meta name="description" content="Ce que je sais faire aujourd'hui, et ce que je suis encore en train d'apprendre : réseaux, systèmes, scripts, support utilisateur." />
+  <meta name="description" content="Trois colonnes sans flatterie : ce que je sais faire, ce que j'apprends, ce qu'il me reste à pratiquer." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
 
-  <header class="site-header">
-    <div class="bar">
-      <a class="brand" href="index.html">Martin Vincent</a>
+  <header class="masthead">
+    <div class="page row">
+      <a class="name" href="index.html">Martin Vincent</a>
       <nav class="nav" aria-label="Navigation principale">
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="competences.html" aria-current="page">Compétences</a></li>
-          <li><a href="projets.html">Projets</a></li>
-          <li><a href="veille.html">Veille</a></li>
-          <li><a href="CV%20Martin%20VINCENT.pdf">CV</a></li>
-        </ul>
+        <a href="index.html">Carnet</a>
+        <a href="competences.html" aria-current="page">Compétences</a>
+        <a href="projets.html">Projets</a>
+        <a href="veille.html">Veille</a>
+        <a href="CV%20Martin%20VINCENT.pdf">CV</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenu" class="wrap">
+  <main id="contenu" class="page">
 
-    <section class="hero">
-      <p class="kicker">Compétences</p>
-      <h1>Ce que je sais faire,<br /><em>et ce qu'il me reste à apprendre</em></h1>
-      <p class="lede">Rien de tout cela n'est arrivé par hasard : chaque ligne vient d'un cours, d'un TP ou d'un stage où je me suis trompé au moins une fois.</p>
+    <section class="opening">
+      <p class="dateline">Compétences · mise à jour de novembre 2026</p>
+      <h1>Ce que je sais,<br /><em>ce qui est en cours, ce qui reste à faire.</em></h1>
+      <p class="chapeau">Trois colonnes, aucune flatterie. La troisième est la plus utile : c'est celle qui me dit quoi travailler ce week-end.</p>
     </section>
 
-    <section class="block">
-      <div class="skills">
+    <section>
+      <div class="three">
         <div>
-          <h3>Réseau et systèmes</h3>
+          <h3>Ce que je sais faire</h3>
           <ul class="plain">
-            <li>Paramétrer les services d'un réseau : DHCP, DNS, Active Directory</li>
-            <li>Configurer des protocoles réseau (TCP/IP, STP) et des VLANs sur un contrôleur Unify</li>
-            <li>Créer et gérer répertoires, fichiers et utilisateurs sous Linux</li>
-            <li>Mettre en place et vérifier les niveaux d'habilitation d'un service</li>
-            <li>Gérer des sauvegardes</li>
+            <li>Installer et paramétrer DHCP, DNS, Active Directory</li>
+            <li>Configurer TCP/IP, STP et des VLANs (contrôleur Unify)</li>
+            <li>Gérer fichiers et utilisateurs sous Linux</li>
+            <li>Écrire des scripts PowerShell pour l'AD</li>
+            <li>Écrire des scripts Python (VS Code)</li>
+            <li>Créer une base MySQL et écrire les requêtes</li>
+            <li>Assister un utilisateur sans lui prendre la souris des mains</li>
+            <li>Configurer un téléphone Cisco et le rattacher à Call Manager</li>
+            <li>Tester une fibre et lire le résultat sans le surinterpréter</li>
+            <li>Gérer des sauvegardes et des niveaux d'habilitation</li>
           </ul>
         </div>
 
         <div>
-          <h3>Scripts et automatisation</h3>
+          <h3>Ce que j'apprends en ce moment</h3>
           <ul class="plain">
-            <li>PowerShell : création et gestion de comptes dans l'Active Directory</li>
-            <li>Python sur Visual Studio Code : scripts de traitement</li>
-            <li>SQL et MySQL : création de bases, requêtes</li>
-            <li>Docker : images et conteneurs, premiers projets</li>
+            <li>Docker : images, conteneurs, répartition de charge</li>
+            <li>Rédiger un plan de tests d'intégration qui serve vraiment à quelque chose</li>
+            <li>Planifier un projet sans que le planning devienne de la décoration</li>
+            <li>Documenter une installation pour la personne qui passera après moi</li>
           </ul>
         </div>
 
         <div>
-          <h3>Support et téléphonie</h3>
+          <h3>Ce qu'il me reste à pratiquer</h3>
           <ul class="plain">
-            <li>Assistance informatique et réseau aux utilisateurs</li>
-            <li>Gestion d'incidents dans une GRC</li>
-            <li>Configuration de téléphones Cisco et de Cisco Call Manager</li>
-            <li>Tests de fibre optique</li>
-          </ul>
-        </div>
-
-        <div>
-          <h3>Projet et méthode</h3>
-          <ul class="plain">
-            <li>Analyser les objectifs et les modalités d'organisation d'un projet</li>
-            <li>Planifier les activités</li>
-            <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
-            <li>Mettre en place son environnement d'apprentissage personnel</li>
+            <li>IPv6 en conditions réelles — je connais la théorie, pas les surprises</li>
+            <li>La supervision (Zabbix ou équivalent) : voir arriver la panne avant l'utilisateur</li>
+            <li>Les sauvegardes à grande échelle, et surtout la restauration</li>
+            <li>Ansible : automatiser l'infrastructure, pas seulement les comptes</li>
+            <li>La sécurité offensive — je n'en connais que les grands principes</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="block">
-      <div class="reading">
-        <h2>Le référentiel BTS, honnêtement</h2>
-        <p>Les quatre compétences du référentiel, je les travaille toutes, mais pas au même niveau. Le réseau et le support, je les ai pratiqués en stage : je sais à peu près où je mets les pieds, et je sais quand je ne sais pas.</p>
-        <p>La gestion de projet, c'est autre chose. Je l'apprends surtout en cours, et ça se voit : je planifie plus facilement un plan d'adressage qu'un planning d'équipe. C'est justement l'intérêt d'un portfolio — on voit ce qui est solide, et ce qui est encore en chantier.</p>
-        <p class="aside">La suite est sur la page <a href="projets.html">Projets</a>, avec ce que j'ai réellement eu à construire.</p>
-      </div>
+    <section>
+      <h2 class="label">Une mise en garde honnête</h2>
+      <p class="chapeau">Plusieurs lignes de la première colonne viennent de TP, pas de production. Si un point vous paraît trop généreux, demandez-moi de le refaire devant vous : c'est le seul juge qui vaille. Le reste est sur la page <a href="projets.html">Projets</a>, avec ce qui a coincé.</p>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot">
-        <p>© 2025–2027 Martin Vincent</p>
-        <p>Écrit et codé à la main. Le code vit sur <a href="https://github.com/mbavincent2607-stack/blog">GitHub</a>.</p>
-      </div>
+  <footer class="page">
+    <div class="foot">
+      <p>© 2025—2027 Martin Vincent · un fichier HTML, une feuille de style, un dépôt GitHub.</p>
+      <p><a href="https://github.com/mbavincent2607-stack/blog">code source</a></p>
     </div>
   </footer>
 </body>
