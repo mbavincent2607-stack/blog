@@ -4,72 +4,63 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Veille technologique — Martin Vincent</title>
-  <meta name="description" content="Ma veille technologique : cybersécurité et matériel, les articles que j'ai lus et ce que j'en retiens." />
+  <meta name="description" content="Ma veille : deux articles lus, deux choses retenues — honeypot chez Resecurity, plateforme Rubin de Nvidia." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
 
-  <header class="site-header">
-    <div class="bar">
-      <a class="brand" href="index.html">Martin Vincent</a>
+  <header class="masthead">
+    <div class="page row">
+      <a class="name" href="index.html">Martin Vincent</a>
       <nav class="nav" aria-label="Navigation principale">
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="competences.html">Compétences</a></li>
-          <li><a href="projets.html">Projets</a></li>
-          <li><a href="veille.html" aria-current="page">Veille</a></li>
-          <li><a href="CV%20Martin%20VINCENT.pdf">CV</a></li>
-        </ul>
+        <a href="index.html">Carnet</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html">Projets</a>
+        <a href="veille.html" aria-current="page">Veille</a>
+        <a href="CV%20Martin%20VINCENT.pdf">CV</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenu" class="wrap">
+  <main id="contenu" class="page">
 
-    <section class="hero">
-      <p class="kicker">Veille technologique</p>
-      <h1>Ce que je lis<br /><em>pour rester à jour</em></h1>
-      <p class="lede">La veille, ce n'est pas lire tout ce qui sort. C'est choisir deux ou trois sources et prendre le temps de comprendre. Voici ce que j'ai gardé ces dernières semaines.</p>
+    <section class="opening">
+      <p class="dateline">Veille technologique · carnet de lecture</p>
+      <h1>Deux articles,<br /><em>deux choses retenues.</em></h1>
+      <p class="chapeau">Je ne note pas tout ce que je lis. Je note ce qui a changé quelque chose dans ma façon de voir — sinon la veille devient une collection d'onglets ouverts.</p>
     </section>
 
-    <section class="block">
-      <div class="grid">
-        <article class="card">
-          <span class="tag">Cybersécurité</span>
-          <h3>Resecurity piège des cybercriminels avec de fausses données</h3>
-          <p>Des cybercriminels pensaient avoir réussi à pirater l'entreprise Resecurity. Ils étaient en réalité dans un piège monté par la société : un faux système, de fausses données synthétiques, et un faux sentiment de réussite.</p>
-          <p>Ce qui me marque, c'est le renversement : au lieu de bloquer l'attaque, on la laisse croire qu'elle a fonctionné. C'est très proche de ce qu'on voit en cours avec les pots de miel, sauf qu'ici le piège est taillé pour occuper l'attaquant plusieurs semaines.</p>
-          <p class="go"><a href="https://www.lemondeinformatique.fr/actualites/lire-resecurity-piege-des-cybercriminels-avec-des-donnees-synthetiques-98970.html" target="_blank" rel="noopener">Lire l'article</a></p>
-        </article>
+    <section>
+      <article class="fiche">
+        <p class="statut">Cybersécurité</p>
+        <h3>Resecurity piège des cybercriminels avec de fausses données</h3>
+        <p>Des attaquants pensaient avoir réussi à pirater l'entreprise Resecurity. Ils étaient en réalité dans un piège : un faux système, de fausses données, et un faux sentiment de réussite entretenu assez longtemps pour qu'ils y croient.</p>
+        <p class="lesson"><b>Ce que j'en retiens</b>Bloquer une attaque est une chose, occuper l'attaquant en est une autre. C'est la logique du pot de miel poussée jusqu'au bout, et ça explique pourquoi la détection compte autant que le pare-feu.</p>
+        <p><a href="https://www.lemondeinformatique.fr/actualites/lire-resecurity-piege-des-cybercriminels-avec-des-donnees-synthetiques-98970.html" target="_blank" rel="noopener">Lire l'article</a></p>
+      </article>
 
-        <article class="card">
-          <span class="tag">Matériel et systèmes</span>
-          <h3>Nvidia détaille sa plateforme Rubin au CES 2026</h3>
-          <p>Nvidia a présenté l'architecture GPU Rubin et les composants qui l'accompagnent, avec des performances annoncées jusqu'à cinq fois supérieures à Blackwell pour l'inférence d'IA.</p>
-          <p>Je ne travaillerai pas sur ces machines de sitôt. Mais c'est utile pour comprendre pourquoi les data centers, et le réseau qui les relie, évoluent aussi vite : dès qu'on change d'échelle de calcul, c'est l'interconnexion qui devient le point dur.</p>
-          <p class="go"><a href="https://www.lemondeinformatique.fr/actualites/lire-nvidia%C2%A0detaille-sa-plateforme-rubin-au-ces-2026%C2%A0-98956.html" target="_blank" rel="noopener">Lire l'article</a></p>
-        </article>
-      </div>
+      <article class="fiche">
+        <p class="statut">Matériel et systèmes</p>
+        <h3>Nvidia détaille sa plateforme Rubin au CES 2026</h3>
+        <p>Nvidia a présenté l'architecture GPU Rubin et les composants qui l'entourent, avec des performances annoncées jusqu'à cinq fois supérieures à Blackwell pour l'inférence d'IA.</p>
+        <p class="lesson"><b>Ce que j'en retiens</b>Je ne toucherai pas à ces machines avant longtemps, mais l'intérêt est ailleurs : quand la puissance de calcul change d'échelle, c'est l'interconnexion qui devient le point dur. C'est aussi mon sujet, en plus petit.</p>
+        <p><a href="https://www.lemondeinformatique.fr/actualites/lire-nvidia%C2%A0detaille-sa-plateforme-rubin-au-ces-2026%C2%A0-98956.html" target="_blank" rel="noopener">Lire l'article</a></p>
+      </article>
 
-      <div class="reading">
-        <h2>Ma méthode, sans prétention</h2>
-        <p>Un flux RSS, un site spécialisé, et un carnet. Je note ce que j'ai compris, pas ce que j'ai lu — la différence se voit au bout de trois semaines.</p>
-        <p class="aside">Cette page se remplit au fil des mois. Elle ne cherche pas à être exhaustive : elle garde ce qui m'a réellement appris quelque chose.</p>
-      </div>
+      <h2 class="label">Ma règle</h2>
+      <p class="chapeau">Un flux RSS, un site spécialisé, un carnet. Une heure par semaine, pas plus. Une page de notes par article, et si je n'ai rien à écrire, c'est que je n'ai pas lu.</p>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot">
-        <p>© 2025–2027 Martin Vincent</p>
-        <p>Écrit et codé à la main. Le code vit sur <a href="https://github.com/mbavincent2607-stack/blog">GitHub</a>.</p>
-      </div>
+  <footer class="page">
+    <div class="foot">
+      <p>© 2025—2027 Martin Vincent · un fichier HTML, une feuille de style, un dépôt GitHub.</p>
+      <p><a href="https://github.com/mbavincent2607-stack/blog">code source</a></p>
     </div>
   </footer>
 </body>
