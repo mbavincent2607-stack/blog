@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projets — Martin Vincent</title>
-  <meta name="description" content="Quatre projets de BTS SIO : ce site, des scripts PowerShell, un projet SQL et Python, et du Docker." />
+  <meta name="description" content="Quatre projets de BTS SIO racontés simplement, avec ce qui a coincé à chaque fois." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -27,44 +27,44 @@
 
     <section class="opening">
       <p class="dateline">Quatre projets</p>
-      <h1>Quatre projets et ce qui n'a pas marché du premier coup.</h1>
-      <p class="chapeau">J'ai surtout retenu les moments où je me suis trompé. C'est là que j'ai appris quelque chose, et c'est aussi ce qui m'a le plus servi en stage.</p>
+      <h1>Quatre projets, dont je ne suis pas toujours fier.</h1>
+      <p class="chapeau">Je les ai rangés du plus simple au plus compliqué. En bas de chaque fiche il y a ce qui m'a posé problème, parce que c'est la partie que je retiens le mieux.</p>
     </section>
 
     <section>
       <article class="fiche">
         <p class="statut">En ligne · HTML / CSS</p>
         <h3>Ce site, écrit à la main</h3>
-        <p>Le site est fait de fichiers HTML et d'une feuille de style. Il n'y a ni framework ni outil de génération : ce que je mets sur GitHub est exactement ce que vous voyez.</p>
-        <p class="lesson"><b>Ce que je changerais</b>Écrire les textes avant de m'occuper du design. On met en page des idées claires, pas l'inverse, et on s'aperçoit plus vite qu'une phrase ne tient pas debout.</p>
+        <p>Il est fait en HTML et en CSS, sans framework et sans outil de génération. Ce que je pousse sur GitHub est exactement ce que vous voyez. Je voulais comprendre ce que je publie, plutôt que cliquer sur un bouton « déployer ».</p>
+        <p class="lesson"><b>Ce que je changerais</b>Écrire les textes d'abord. J'ai passé une soirée à faire des colonnes pour réaliser ensuite que je n'avais rien à mettre dedans.</p>
         <p><a href="https://github.com/mbavincent2607-stack/blog">Voir le code</a></p>
       </article>
 
       <article class="fiche">
         <p class="statut">Rendu en formation · PowerShell</p>
         <h3>Scripts d'administration des comptes</h3>
-        <p>Un script qui demande les informations, vérifie ce qu'on lui donne, puis crée le compte dans l'Active Directory. Le but était de supprimer la saisie manuelle.</p>
-        <p class="lesson"><b>Ce qui a coincé</b>Les homonymes, les noms composés et les gens qui tapent « oui » au lieu de « O ». Une bonne partie du code sert à traiter des cas auxquels je n'avais pas pensé.</p>
+        <p>Un script qui pose quelques questions, vérifie les réponses et crée le compte dans l'Active Directory. L'idée de départ, c'était d'arrêter de tout taper à la main.</p>
+        <p class="lesson"><b>Ce qui a coincé</b>Les homonymes, les noms à particules et les gens qui tapent « oui » au lieu de « O ». Un tiers du code sert à traiter des cas bizarres que je n'avais pas imaginés.</p>
         <p><a href="mailto:mvincent@la-joliverie.com?subject=Scripts%20PowerShell">Demander le dossier</a></p>
       </article>
 
       <article class="fiche">
         <p class="statut">Projet d'équipe · PowerShell / Python / SQL</p>
         <h3>Gestion automatisée des utilisateurs</h3>
-        <p>Une base MySQL, des scripts pour créer et extraire des comptes, une machine virtuelle dans le domaine et des informations récupérées dans l'Active Directory. C'était un projet à deux.</p>
-        <p class="lesson"><b>Ce qui a coincé</b>Faire parler trois langages qui n'ont pas été pensés ensemble, et se mettre d'accord sur la structure des données avant d'écrire la première ligne.</p>
+        <p>On était deux. Une base MySQL, des scripts Python et PowerShell, une machine virtuelle dans le domaine et les informations qui remontent de l'AD. Trois langages pour un seul sujet : l'utilisateur.</p>
+        <p class="lesson"><b>Ce qui a coincé</b>Se mettre d'accord sur la structure de la base. On a codé deux jours chacun de notre côté avant de voir qu'on n'avait pas les mêmes noms de colonnes.</p>
         <p><a href="mailto:mvincent@la-joliverie.com?subject=Projet%20gestion%20des%20utilisateurs">Demander le dossier</a></p>
       </article>
 
       <article class="fiche">
         <p class="statut">En cours · Docker</p>
         <h3>Conteneurs et répartition de charge</h3>
-        <p>Je travaille sur les images et les conteneurs, avec plusieurs instances derrière une répartition de charge. C'est le sujet sur lequel je passe le plus de temps pour le moins de lignes.</p>
-        <p class="lesson"><b>Ce qui a coincé</b>J'ai perdu une soirée à chercher une configuration qui avait disparu avec le conteneur précédent. Un conteneur ne garde rien, il fallait un volume.</p>
+        <p>Des images, des conteneurs, puis plusieurs instances derrière un répartiteur de charge. C'est le projet sur lequel je passe le plus de temps pour le moins de lignes.</p>
+        <p class="lesson"><b>Ce qui a coincé</b>J'ai cherché pendant une soirée une configuration qui avait disparu. Normal : un conteneur ne garde rien. Il fallait un volume, et je ne le savais pas encore.</p>
         <p><a href="mailto:mvincent@la-joliverie.com?subject=Projet%20Docker">En savoir plus</a></p>
       </article>
 
-      <p class="chapeau" style="margin-top: 1.5rem;">Les dossiers complets ne sont pas publics, parce qu'ils contiennent des noms d'utilisateurs et des configurations internes. Je peux les envoyer par mail.</p>
+      <p class="chapeau" style="margin-top: 1.5rem;">Certains dossiers ne sont pas en ligne, il y a des noms de vrais utilisateurs dedans. Demandez-les, je les envoie par mail.</p>
     </section>
 
   </main>
