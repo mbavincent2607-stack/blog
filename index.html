@@ -3,96 +3,95 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Martin Vincent — étudiant en BTS SIO, réseaux et systèmes</title>
-  <meta name="description" content="Le carnet de Martin Vincent, étudiant en BTS SIO à La Joliverie : administration réseaux et systèmes, scripts, et ce que les stages m'ont appris." />
+  <title>Martin Vincent — carnet de bord</title>
+  <meta name="description" content="Carnet de Martin Vincent, étudiant en BTS SIO : ce que je fais, ce que je rate, ce que je retiens." />
   <meta name="author" content="Martin Vincent" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
 
-  <header class="site-header">
-    <div class="bar">
-      <a class="brand" href="index.html">Martin Vincent</a>
+  <header class="masthead">
+    <div class="page row">
+      <a class="name" href="index.html">Martin Vincent</a>
       <nav class="nav" aria-label="Navigation principale">
-        <ul>
-          <li><a href="index.html" aria-current="page">Accueil</a></li>
-          <li><a href="competences.html">Compétences</a></li>
-          <li><a href="projets.html">Projets</a></li>
-          <li><a href="veille.html">Veille</a></li>
-          <li><a href="CV%20Martin%20VINCENT.pdf">CV</a></li>
-        </ul>
+        <a href="index.html" aria-current="page">Carnet</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html">Projets</a>
+        <a href="veille.html">Veille</a>
+        <a href="CV%20Martin%20VINCENT.pdf">CV</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenu" class="wrap">
+  <main id="contenu" class="page">
 
-    <section class="hero">
-      <p class="kicker">Carnet de bord · BTS SIO</p>
-      <h1>Martin Vincent,<br /><em>les mains dans le réseau</em></h1>
-      <p class="lede">Étudiant en BTS SIO à La Joliverie, à Saint-Sébastien-sur-Loire. Je passe mes journées à faire parler des machines entre elles — et parfois, ça marche du premier coup.</p>
+    <section class="opening">
+      <p class="dateline">Saint-Sébastien-sur-Loire · BTS SIO · 2025—2027</p>
+      <h1>Je répare des réseaux,<br /><em>et parfois j'apprends pourquoi ils tombaient.</em></h1>
+      <p class="chapeau">Je m'appelle Martin Vincent, j'ai 18 ans. Ce site n'est pas un CV en ligne : c'est l'endroit où je note ce que je comprends, stage après stage, et où je garde aussi ce que je n'ai pas compris du premier coup.</p>
     </section>
 
-    <section id="about" class="block">
-      <div class="reading">
-        <h2>Qui je suis</h2>
-        <p>J'ai 18 ans et je suis en BTS SIO, Services informatiques aux organisations, du côté de l'administration des systèmes et des réseaux. Je n'ai pas choisi cette voie parce qu'elle faisait sérieuse sur un CV, mais parce que j'aime le moment où quelque chose qui ne marchait pas se remet à marcher.</p>
-        <p>Avant, il y a eu un bac pro Système numérique, option RISC, au lycée de l'Hyrome. C'est là que j'ai touché mes premiers VLAN, mes premiers serveurs, mes premières lignes de commande tapées un peu au hasard. Je n'ai pas tout compris d'un coup. Honnêtement, je comprends mieux aujourd'hui qu'à l'époque, et c'est plutôt rassurant.</p>
-        <p>Trois stages m'ont appris plus de choses que bien des cours : Proginov, l'AEFE et Ozanam. À chaque fois, la même leçon — un réseau d'entreprise n'est pas un laboratoire. Quelqu'un travaille dessus pendant qu'on le modifie.</p>
-        <p class="aside">En dehors de l'écran, il y a le sport et beaucoup de lecture. J'écris aussi, un peu. Un réseau qu'on n'arrive pas à expliquer simplement est un réseau qu'on aura du mal à dépanner.</p>
-      </div>
+    <section id="journal">
+      <h2 class="label">Journal</h2>
+
+      <article class="entry">
+        <p class="when">Mai — juin 2022<span>Proginov</span></p>
+        <div>
+          <h3>Un ticket, ce n'est pas de la paperasse</h3>
+          <p>C'était mon premier vrai stage. Tests de fibre optique, téléphones Cisco à configurer, et la saisie des incidents dans la GRC. Je trouvais cette dernière partie franchement ingrate.</p>
+          <p>Puis un technicien a retrouvé une panne en relisant deux tickets de la semaine d'avant : même symptôme, même armoire. <mark>Le ticket n'était pas de la paperasse, c'était un indice.</mark> Je remplis les champs un peu différemment depuis.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">Janvier — février 2024<span>AEFE</span></p>
+        <div>
+          <h3>PowerShell m'a appris l'humilité</h3>
+          <p>Créer des comptes dans l'Active Directory à la main, c'est long ; en script, c'est rapide. Rapide, c'est justement le problème. Mon premier lancement a produit des comptes presque corrects, ce qui est pire que des comptes faux.</p>
+          <p>Depuis, je fais un compte, puis cinq, puis le reste. Et avant toute commande qui modifie quelque chose, je regarde ce qu'elle ferait : <code>-WhatIf</code> existe pour ça.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">Février 2024<span>Ozanam</span></p>
+        <div>
+          <h3>Le réseau de quelqu'un d'autre</h3>
+          <p>Assistance aux utilisateurs, VLANs sur un contrôleur Unify, serveur DHCP, DNS, pare-feu. Personne ne m'avait prévenu : le plus dur n'est pas de configurer, c'est de ne pas casser le travail des autres pendant qu'on configure.</p>
+          <p>Un VLAN mal nommé, une règle dont plus personne ne se souvient : on demande avant de « nettoyer ». C'est la seule règle que je me suis donnée et que je n'ai pas encore eu envie d'enfreindre.</p>
+        </div>
+      </article>
     </section>
 
-    <section id="journal" class="block">
-      <div class="reading">
-        <h2>Ce que je note en chemin</h2>
-        <p class="intro">Trois choses que les stages m'ont apprises, écrites à chaud pour ne pas les oublier.</p>
-
-        <article class="note">
-          <p class="note-meta">Stage · Proginov, La Chevrolière</p>
-          <h3>Un ticket, ce n'est pas un formulaire à remplir</h3>
-          <p>J'y ai testé de la fibre optique, configuré des téléphones Cisco, touché à Call Manager. Mais ce qui m'est resté, c'est la gestion des incidents dans la GRC. Au début, je remplissais les champs en soupirant : de la paperasse. Puis j'ai vu un technicien retrouver une panne en relisant deux tickets de la semaine d'avant — même symptôme, même armoire. Depuis, je note tout, même ce qui paraît anodin. Un ticket bien écrit, c'est un collègue qu'on aide six mois plus tard.</p>
-        </article>
-
-        <article class="note">
-          <p class="note-meta">Stage · AEFE, service informatique</p>
-          <h3>PowerShell, Active Directory, et l'ordre des choses</h3>
-          <p>Créer des comptes dans l'Active Directory, puis automatiser la création avec PowerShell : sur le papier, c'est le genre de mission qui donne envie. Mon script marchait parfaitement sur mon poste. Lancé sur l'annuaire réel, c'était une autre histoire. J'en ai retenu une règle : un compte d'abord, cinq ensuite, et on relit chaque ligne avant d'appuyer sur Entrée. Ça m'a aussi donné le goût d'écrire des scripts qu'un autre que moi peut comprendre.</p>
-        </article>
-
-        <article class="note">
-          <p class="note-meta">Stage · Ozanam, assistance et réseau</p>
-          <h3>Comprendre l'existant avant d'y toucher</h3>
-          <p>Assistance aux utilisateurs, puis paramétrage de VLANs sur un contrôleur Unify, d'un serveur DHCP, d'un DNS et d'un pare-feu. Le plus difficile n'a pas été la configuration : c'était de comprendre ce qui était déjà en place, et pourquoi. Un VLAN mal nommé, une règle de pare-feu dont plus personne ne se souvient — il faut demander, noter, et surtout ne pas « nettoyer » ce qu'on ne comprend pas encore.</p>
-        </article>
-      </div>
+    <section id="maintenant">
+      <h2 class="label">En ce moment</h2>
+      <ul class="now-list">
+        <li><span>Études</span> Première année de BTS SIO à La Joliverie.</li>
+        <li><span>Projet</span> Docker et répartition de charge entre conteneurs.</li>
+        <li><span>Lecture</span> Deux articles de veille par semaine, pas plus : au-delà, je survole.</li>
+        <li><span>Objectif</span> Tenir un plan d'adressage propre du premier coup, sans repasser derrière moi.</li>
+      </ul>
     </section>
 
-    <section id="contact" class="block">
-      <div class="reading">
-        <h2>Me joindre</h2>
-        <p>Pas de formulaire ici : le site tourne sur GitHub Pages, qui ne fait tourner aucun serveur. Un mail direct marche mieux de toute façon.</p>
-        <ul class="links">
-          <li><a href="mailto:mvincent@la-joliverie.com">mvincent@la-joliverie.com</a> <span class="muted">— le plus simple, je lis mes mails le soir</span></li>
-          <li><a href="https://www.linkedin.com/in/martin-vincent-b1364b30a/" rel="me">LinkedIn</a> <span class="muted">— pour le réseau, au sens propre comme au figuré</span></li>
-          <li><a href="CV%20Martin%20VINCENT.pdf">Mon CV</a> <span class="muted">— en PDF, une page</span></li>
-        </ul>
-        <p class="aside">Le téléphone, sur demande. Je préfère ne pas l'écrire en clair sur une page publique.</p>
+    <section id="contact">
+      <h2 class="label">Me joindre</h2>
+      <div class="contact-lines">
+        <p><span>Email</span> <a href="mailto:mvincent@la-joliverie.com">mvincent@la-joliverie.com</a> — je réponds en général le soir.</p>
+        <p><span>LinkedIn</span> <a href="https://www.linkedin.com/in/martin-vincent-b1364b30a/" rel="me">martin-vincent</a> — pour le réseau, au sens propre comme au figuré.</p>
+        <p><span>CV</span> <a href="CV%20Martin%20VINCENT.pdf">la version PDF</a> — une page, celle que j'envoie aux entreprises.</p>
+        <p><span>Téléphone</span> sur demande. Pas question de l'écrire en clair sur une page publique.</p>
       </div>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot">
-        <p>© 2025–2027 Martin Vincent</p>
-        <p>Écrit et codé à la main. Le code vit sur <a href="https://github.com/mbavincent2607-stack/blog">GitHub</a>.</p>
-      </div>
+  <footer class="page">
+    <div class="foot">
+      <p>© 2025—2027 Martin Vincent · un fichier HTML, une feuille de style, un dépôt GitHub.</p>
+      <p><a href="https://github.com/mbavincent2607-stack/blog">code source</a></p>
     </div>
   </footer>
 </body>
