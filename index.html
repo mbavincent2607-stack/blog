@@ -2,57 +2,97 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Martin VINCENT - Blog</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Martin Vincent — étudiant en BTS SIO, réseaux et systèmes</title>
+  <meta name="description" content="Le carnet de Martin Vincent, étudiant en BTS SIO à La Joliverie : administration réseaux et systèmes, scripts, et ce que les stages m'ont appris." />
+  <meta name="author" content="Martin Vincent" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="container hero">
-      <div class="hero-content">
-        <h1>Martin VINCENT</h1>
-        <p>Étudiant en BTS SIO</p>
-        <nav class="main-nav" aria-label="Navigation principale">
-          <ul>
-            <li><a href="#about">À Propos</a></li>
-            <li><a href="competences.html#skills">Compétences</a></li>
-            <li><a href="projets.html">Projets</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="veille.html">Veille Technologique</a></li>
-            <li><a href="CV Martin VINCENT.pdf">Télécharger mon CV</a></li>
-          </ul>
-        </nav>
-      </div>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Martin Vincent</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="veille.html">Veille</a></li>
+          <li><a href="CV%20Martin%20VINCENT.pdf">CV</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section id="about" class="section">
-      <h2>À propos de moi</h2>
-      <p>Bonjour ! Je m'appelle Martin Vincent, j'ai 18 ans et je suis étudiant en BTS SIO (Services Informatiques aux Organisations). Je suis passionné par l'administration des systèmes réseaux.</p>
+  <main id="contenu" class="wrap">
+
+    <section class="hero">
+      <p class="kicker">Carnet de bord · BTS SIO</p>
+      <h1>Martin Vincent,<br /><em>les mains dans le réseau</em></h1>
+      <p class="lede">Étudiant en BTS SIO à La Joliverie, à Saint-Sébastien-sur-Loire. Je passe mes journées à faire parler des machines entre elles — et parfois, ça marche du premier coup.</p>
     </section>
 
-    <section id="contact" class="section">
-      <h2>Me Contacter</h2>
-      <form action="mailto:mvincent@la-joliverie.com" method="post" enctype="text/plain">
-        <label for="name">Votre Nom :</label>
-        <input type="text" id="name" name="nom" placeholder="Votre nom" required>
-        <label for="email">Votre Email :</label>
-        <input type="email" id="email" name="email" placeholder="Votre email" required>
-        <label for="message">Votre Message :</label>
-        <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
-        <button class="btn" type="submit">Envoyer le message</button>
-      </form>
-      <div class="contact-info">
-        <p><strong>Email :</strong> <a href="mailto:mvincent@la-joliverie.com">mvincent@la-joliverie.com</a></p>
-        <p><strong>Téléphone :</strong> ** ** ** ** **</p>
+    <section id="about" class="block">
+      <div class="reading">
+        <h2>Qui je suis</h2>
+        <p>J'ai 18 ans et je suis en BTS SIO, Services informatiques aux organisations, du côté de l'administration des systèmes et des réseaux. Je n'ai pas choisi cette voie parce qu'elle faisait sérieuse sur un CV, mais parce que j'aime le moment où quelque chose qui ne marchait pas se remet à marcher.</p>
+        <p>Avant, il y a eu un bac pro Système numérique, option RISC, au lycée de l'Hyrome. C'est là que j'ai touché mes premiers VLAN, mes premiers serveurs, mes premières lignes de commande tapées un peu au hasard. Je n'ai pas tout compris d'un coup. Honnêtement, je comprends mieux aujourd'hui qu'à l'époque, et c'est plutôt rassurant.</p>
+        <p>Trois stages m'ont appris plus de choses que bien des cours : Proginov, l'AEFE et Ozanam. À chaque fois, la même leçon — un réseau d'entreprise n'est pas un laboratoire. Quelqu'un travaille dessus pendant qu'on le modifie.</p>
+        <p class="aside">En dehors de l'écran, il y a le sport et beaucoup de lecture. J'écris aussi, un peu. Un réseau qu'on n'arrive pas à expliquer simplement est un réseau qu'on aura du mal à dépanner.</p>
       </div>
     </section>
+
+    <section id="journal" class="block">
+      <div class="reading">
+        <h2>Ce que je note en chemin</h2>
+        <p class="intro">Trois choses que les stages m'ont apprises, écrites à chaud pour ne pas les oublier.</p>
+
+        <article class="note">
+          <p class="note-meta">Stage · Proginov, La Chevrolière</p>
+          <h3>Un ticket, ce n'est pas un formulaire à remplir</h3>
+          <p>J'y ai testé de la fibre optique, configuré des téléphones Cisco, touché à Call Manager. Mais ce qui m'est resté, c'est la gestion des incidents dans la GRC. Au début, je remplissais les champs en soupirant : de la paperasse. Puis j'ai vu un technicien retrouver une panne en relisant deux tickets de la semaine d'avant — même symptôme, même armoire. Depuis, je note tout, même ce qui paraît anodin. Un ticket bien écrit, c'est un collègue qu'on aide six mois plus tard.</p>
+        </article>
+
+        <article class="note">
+          <p class="note-meta">Stage · AEFE, service informatique</p>
+          <h3>PowerShell, Active Directory, et l'ordre des choses</h3>
+          <p>Créer des comptes dans l'Active Directory, puis automatiser la création avec PowerShell : sur le papier, c'est le genre de mission qui donne envie. Mon script marchait parfaitement sur mon poste. Lancé sur l'annuaire réel, c'était une autre histoire. J'en ai retenu une règle : un compte d'abord, cinq ensuite, et on relit chaque ligne avant d'appuyer sur Entrée. Ça m'a aussi donné le goût d'écrire des scripts qu'un autre que moi peut comprendre.</p>
+        </article>
+
+        <article class="note">
+          <p class="note-meta">Stage · Ozanam, assistance et réseau</p>
+          <h3>Comprendre l'existant avant d'y toucher</h3>
+          <p>Assistance aux utilisateurs, puis paramétrage de VLANs sur un contrôleur Unify, d'un serveur DHCP, d'un DNS et d'un pare-feu. Le plus difficile n'a pas été la configuration : c'était de comprendre ce qui était déjà en place, et pourquoi. Un VLAN mal nommé, une règle de pare-feu dont plus personne ne se souvient — il faut demander, noter, et surtout ne pas « nettoyer » ce qu'on ne comprend pas encore.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="block">
+      <div class="reading">
+        <h2>Me joindre</h2>
+        <p>Pas de formulaire ici : le site tourne sur GitHub Pages, qui ne fait tourner aucun serveur. Un mail direct marche mieux de toute façon.</p>
+        <ul class="links">
+          <li><a href="mailto:mvincent@la-joliverie.com">mvincent@la-joliverie.com</a> <span class="muted">— le plus simple, je lis mes mails le soir</span></li>
+          <li><a href="https://www.linkedin.com/in/martin-vincent-b1364b30a/" rel="me">LinkedIn</a> <span class="muted">— pour le réseau, au sens propre comme au figuré</span></li>
+          <li><a href="CV%20Martin%20VINCENT.pdf">Mon CV</a> <span class="muted">— en PDF, une page</span></li>
+        </ul>
+        <p class="aside">Le téléphone, sur demande. Je préfère ne pas l'écrire en clair sur une page publique.</p>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2025-2027 - Martin Vincent | Blog</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot">
+        <p>© 2025–2027 Martin Vincent</p>
+        <p>Écrit et codé à la main. Le code vit sur <a href="https://github.com/mbavincent2607-stack/blog">GitHub</a>.</p>
+      </div>
     </div>
   </footer>
 </body>
