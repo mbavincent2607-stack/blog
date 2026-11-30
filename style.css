@@ -1,21 +1,16 @@
 /* ------------------------------------------------------------------
-   Blog de Martin Vincent — version carnet.
-   Un journal imprimé plutôt qu'un site vitrine : une feuille de style,
-   aucun script, aucun framework.
+   Blog de Martin Vincent — feuille de style simple.
+   Police système, texte lisible, aucune dépendance.
    ------------------------------------------------------------------ */
 
 :root {
-  --paper: #fdfcfa;
-  --ink: #15181c;
-  --ink-2: #4d535b;
-  --ink-3: #8a919a;
-  --rule: #e7e4df;
-  --blue: #2b4c7e;
-  --mark: #fff2c9;
-  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --page: 62rem;
+  --bg: #ffffff;
+  --ink: #1d1d1d;
+  --ink-2: #4a4a4a;
+  --ink-3: #747474;
+  --rule: #e3e3e3;
+  --link: #1b4f8a;
+  --page: 44rem;
 }
 
 *,
@@ -30,18 +25,17 @@ html {
 
 body {
   margin: 0;
-  background: var(--paper);
+  background: var(--bg);
   color: var(--ink);
-  font-family: var(--sans);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   font-size: 1.0625rem;
-  line-height: 1.7;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
 
 a {
-  color: var(--blue);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
+  color: var(--link);
+  text-underline-offset: 2px;
 }
 
 a:hover {
@@ -49,8 +43,16 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 2px solid var(--blue);
+  outline: 2px solid var(--link);
   outline-offset: 3px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: #f4f4f4;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
 }
 
 .skip {
@@ -61,15 +63,9 @@ a:hover {
 .skip:focus {
   left: 1rem;
   top: 1rem;
-  background: var(--paper);
+  background: #fff;
   padding: 0.6rem 0.9rem;
   z-index: 10;
-}
-
-mark {
-  background: var(--mark);
-  color: inherit;
-  padding: 0 0.12em;
 }
 
 /* --- en-tête ---------------------------------------------------- */
@@ -77,12 +73,12 @@ mark {
 .page {
   max-width: var(--page);
   margin: 0 auto;
-  padding: 0 clamp(1.1rem, 5vw, 3rem);
+  padding: 0 clamp(1.1rem, 5vw, 2rem);
 }
 
 .masthead {
   border-bottom: 1px solid var(--rule);
-  padding: 1.5rem 0 1.1rem;
+  padding: 1.2rem 0 1rem;
 }
 
 .row {
@@ -90,28 +86,21 @@ mark {
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.6rem 1rem;
+  gap: 0.5rem 1rem;
 }
 
 .name {
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 600;
   color: var(--ink);
   text-decoration: none;
 }
 
 .nav a {
-  font-family: var(--mono);
-  font-size: 0.76rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--ink-3);
+  font-size: 0.92rem;
+  color: var(--ink-2);
   text-decoration: none;
-  margin-left: 1.25rem;
-  padding-bottom: 2px;
-  border-bottom: 1px solid transparent;
+  margin-left: 1.15rem;
 }
 
 .nav a:first-child {
@@ -120,207 +109,198 @@ mark {
 
 .nav a:hover {
   color: var(--ink);
+  text-decoration: underline;
 }
 
 .nav a[aria-current="page"] {
-  color: var(--blue);
-  border-bottom-color: var(--blue);
+  color: var(--ink);
+  font-weight: 600;
 }
 
 /* --- ouverture -------------------------------------------------- */
 
 .opening {
-  padding: clamp(2.6rem, 8vw, 4.6rem) 0 clamp(1.8rem, 4vw, 3rem);
+  padding: 2.6rem 0 1.6rem;
 }
 
 .dateline {
-  margin: 0 0 1.4rem;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  margin: 0 0 0.9rem;
+  font-size: 0.85rem;
   color: var(--ink-3);
 }
 
 .opening h1 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(2.4rem, 7.2vw, 4.8rem);
-  line-height: 0.99;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.7rem, 4.8vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
   margin: 0;
-  max-width: 44rem;
-}
-
-.opening h1 em {
-  font-style: italic;
-  color: var(--blue);
 }
 
 .chapeau {
-  max-width: 38rem;
-  margin: 1.7rem 0 0;
+  margin: 1.1rem 0 0;
   color: var(--ink-2);
-  font-size: 1.08rem;
 }
 
-/* --- intitulés de section --------------------------------------- */
+/* --- titres de section ------------------------------------------ */
 
 .label {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin: 0 0 0.4rem;
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink-3);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 2.4rem 0 0.6rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--rule);
 }
 
-.label::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--rule);
+section .label:first-child {
+  margin-top: 0;
 }
 
 section {
-  padding-bottom: clamp(2rem, 5vw, 3rem);
+  padding-bottom: 2rem;
 }
 
-/* --- entrées de journal ----------------------------------------- */
+/* --- entrées de stage ------------------------------------------- */
 
 .entry {
   display: grid;
-  grid-template-columns: 9rem 1fr;
-  gap: 2.4rem;
-  padding: 2.2rem 0 1.2rem;
-  border-top: 1px solid var(--rule);
+  grid-template-columns: 10rem 1fr;
+  gap: 1.6rem;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.entry:last-child {
+  border-bottom: 0;
 }
 
 .when {
   margin: 0;
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  line-height: 1.9;
-  letter-spacing: 0.03em;
+  font-size: 0.87rem;
   color: var(--ink-3);
 }
 
 .when span {
   display: block;
-  color: var(--ink);
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
+  color: var(--ink-2);
+  font-weight: 500;
 }
 
 .entry h3 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(1.3rem, 2.6vw, 1.62rem);
-  line-height: 1.25;
-  letter-spacing: -0.01em;
-  margin: 0 0 0.7rem;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 0.5rem;
 }
 
 .entry p {
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.75rem;
   color: var(--ink-2);
-  max-width: 36rem;
+}
+
+.entry p:last-child {
+  margin-bottom: 0;
 }
 
 /* --- en ce moment ----------------------------------------------- */
 
 .now-list {
   list-style: none;
-  margin: 0.4rem 0 0;
+  margin: 0.6rem 0 0;
   padding: 0;
-  border-top: 1px solid var(--rule);
 }
 
 .now-list li {
   display: grid;
-  grid-template-columns: 9rem 1fr;
-  gap: 2.4rem;
-  padding: 0.9rem 0;
+  grid-template-columns: 10rem 1fr;
+  gap: 1.6rem;
+  padding: 0.65rem 0;
   border-bottom: 1px solid var(--rule);
   color: var(--ink-2);
 }
 
 .now-list span {
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--ink-3);
+  color: var(--ink);
+  font-weight: 500;
 }
 
-/* --- fiches projets --------------------------------------------- */
+/* --- fiches projets et veille ----------------------------------- */
 
 .fiche {
-  padding: 1.9rem 0 1.3rem;
-  border-top: 1px solid var(--rule);
+  padding: 1.4rem 0;
+  border-bottom: 1px solid var(--rule);
 }
 
 .fiche h3 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 1.45rem;
-  line-height: 1.25;
-  margin: 0 0 0.6rem;
-}
-
-.fiche p {
-  margin: 0 0 0.8rem;
-  color: var(--ink-2);
-  max-width: 38rem;
-}
-
-.fiche .statut {
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-3);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.35;
   margin: 0 0 0.5rem;
 }
 
-.lesson {
-  margin: 0.9rem 0 0;
-  padding-left: 1rem;
-  border-left: 2px solid var(--mark);
+.fiche p {
+  margin: 0 0 0.7rem;
   color: var(--ink-2);
-  font-size: 0.97rem;
-  max-width: 36rem;
+}
+
+.fiche .statut {
+  font-size: 0.85rem;
+  color: var(--ink-3);
+  margin: 0 0 0.3rem;
+}
+
+.lesson {
+  background: #f7f7f5;
+  border-left: 3px solid #d8d8d4;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.98rem;
 }
 
 .lesson b {
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--ink-3);
   display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-3);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
   margin-bottom: 0.15rem;
+}
+
+/* --- listes de la veille ---------------------------------------- */
+
+.alerts {
+  margin: 0.8rem 0 1rem;
+  padding-left: 1.3rem;
+  color: var(--ink-2);
+}
+
+.alerts li {
+  margin-bottom: 0.4rem;
+}
+
+.queries {
+  margin: 0.8rem 0 1rem;
+  padding-left: 1.3rem;
+  color: var(--ink-2);
+}
+
+.queries li {
+  margin-bottom: 0.45rem;
 }
 
 /* --- colonnes compétences --------------------------------------- */
 
 .three {
   display: grid;
-  gap: 2rem 2.4rem;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
   margin-top: 0.8rem;
 }
 
 .three h3 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 1.2rem;
-  margin: 0 0 0.6rem;
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
 }
 
 .plain {
@@ -330,7 +310,7 @@ section {
 }
 
 .plain li {
-  padding: 0.55rem 0;
+  padding: 0.5rem 0;
   border-bottom: 1px solid var(--rule);
   color: var(--ink-2);
   font-size: 0.97rem;
@@ -339,22 +319,21 @@ section {
 /* --- contact ---------------------------------------------------- */
 
 .contact-lines {
-  margin-top: 0.9rem;
+  margin-top: 0.7rem;
 }
 
 .contact-lines p {
   margin: 0;
-  padding: 0.7rem 0;
+  padding: 0.6rem 0;
   border-bottom: 1px solid var(--rule);
   color: var(--ink-2);
 }
 
 .contact-lines span {
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.07em;
-  color: var(--ink-3);
-  margin-right: 0.6rem;
+  display: inline-block;
+  min-width: 6.5rem;
+  color: var(--ink);
+  font-weight: 500;
 }
 
 /* --- pied ------------------------------------------------------- */
@@ -363,12 +342,10 @@ section {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 0.6rem 1.5rem;
-  padding: 1.8rem 0 4rem;
+  gap: 0.5rem 1.5rem;
+  padding: 1.6rem 0 3.5rem;
   border-top: 1px solid var(--rule);
-  font-family: var(--mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.03em;
+  font-size: 0.88rem;
   color: var(--ink-3);
 }
 
@@ -376,38 +353,32 @@ section {
   margin: 0;
 }
 
-/* --- adaptations ------------------------------------------------ */
+/* --- mobile ----------------------------------------------------- */
 
-@media (max-width: 700px) {
+@media (max-width: 640px) {
   .entry,
   .now-list li {
     grid-template-columns: 1fr;
-    gap: 0.6rem;
-  }
-
-  .entry {
-    padding-top: 1.7rem;
+    gap: 0.35rem;
   }
 
   .when span {
     display: inline;
-    margin-left: 0.3rem;
-  }
-
-  .nav a {
-    margin-left: 0;
-    margin-right: 1.1rem;
+    margin-left: 0.4rem;
   }
 
   .nav {
     width: 100%;
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
+  .nav a {
+    margin-left: 0;
+    margin-right: 1rem;
+  }
+
+  .contact-lines span {
+    display: block;
+    min-width: 0;
   }
 }
 
@@ -415,14 +386,5 @@ section {
   .masthead,
   .foot {
     display: none;
-  }
-
-  body {
-    background: #fff;
-  }
-
-  .entry,
-  .fiche {
-    break-inside: avoid;
   }
 }
