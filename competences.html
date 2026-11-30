@@ -1,60 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Martin VINCENT - Compétences</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compétences — Martin Vincent</title>
+  <meta name="description" content="Ce que je sais faire aujourd'hui, et ce que je suis encore en train d'apprendre : réseaux, systèmes, scripts, support utilisateur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="container hero">
-      <div class="hero-content">
-        <h1>Martin VINCENT</h1>
-        <p>Étudiant en BTS SIO</p>
-        <nav class="main-nav" aria-label="Navigation principale">
-          <ul>
-            <li><a href="index.html#about">À Propos</a></li>
-            <li><a href="competences.html#skills">Compétences</a></li>
-            <li><a href="projets.html">Projets</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-            <li><a href="veille.html">Veille Technologique</a></li>
-            <li><a href="CV Martin VINCENT.pdf">Télécharger mon CV</a></li>
-          </ul>
-        </nav>
-      </div>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html">Martin Vincent</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html" aria-current="page">Compétences</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="veille.html">Veille</a></li>
+          <li><a href="CV%20Martin%20VINCENT.pdf">CV</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section id="skills" class="section">
-      <h2>Compétences</h2>
-      <button id="show-skills" class="btn">Afficher les compétences</button>
-      <ul class="skills-list" style="display:none; margin-top: 20px;">
-        <li>Mettre en place et vérifier les niveaux d'habilitation associés à un service, Gérer des sauvegardes</li>
-        <li>Analyser les objectifs et les modalités d'organisation d'un projet, Planifier les activités</li>
-        <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
-        <li>Mettre en place son environnement d'apprentissage personnel</li>
-      </ul>
+  <main id="contenu" class="wrap">
+
+    <section class="hero">
+      <p class="kicker">Compétences</p>
+      <h1>Ce que je sais faire,<br /><em>et ce qu'il me reste à apprendre</em></h1>
+      <p class="lede">Rien de tout cela n'est arrivé par hasard : chaque ligne vient d'un cours, d'un TP ou d'un stage où je me suis trompé au moins une fois.</p>
     </section>
+
+    <section class="block">
+      <div class="skills">
+        <div>
+          <h3>Réseau et systèmes</h3>
+          <ul class="plain">
+            <li>Paramétrer les services d'un réseau : DHCP, DNS, Active Directory</li>
+            <li>Configurer des protocoles réseau (TCP/IP, STP) et des VLANs sur un contrôleur Unify</li>
+            <li>Créer et gérer répertoires, fichiers et utilisateurs sous Linux</li>
+            <li>Mettre en place et vérifier les niveaux d'habilitation d'un service</li>
+            <li>Gérer des sauvegardes</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Scripts et automatisation</h3>
+          <ul class="plain">
+            <li>PowerShell : création et gestion de comptes dans l'Active Directory</li>
+            <li>Python sur Visual Studio Code : scripts de traitement</li>
+            <li>SQL et MySQL : création de bases, requêtes</li>
+            <li>Docker : images et conteneurs, premiers projets</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Support et téléphonie</h3>
+          <ul class="plain">
+            <li>Assistance informatique et réseau aux utilisateurs</li>
+            <li>Gestion d'incidents dans une GRC</li>
+            <li>Configuration de téléphones Cisco et de Cisco Call Manager</li>
+            <li>Tests de fibre optique</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Projet et méthode</h3>
+          <ul class="plain">
+            <li>Analyser les objectifs et les modalités d'organisation d'un projet</li>
+            <li>Planifier les activités</li>
+            <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
+            <li>Mettre en place son environnement d'apprentissage personnel</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="reading">
+        <h2>Le référentiel BTS, honnêtement</h2>
+        <p>Les quatre compétences du référentiel, je les travaille toutes, mais pas au même niveau. Le réseau et le support, je les ai pratiqués en stage : je sais à peu près où je mets les pieds, et je sais quand je ne sais pas.</p>
+        <p>La gestion de projet, c'est autre chose. Je l'apprends surtout en cours, et ça se voit : je planifie plus facilement un plan d'adressage qu'un planning d'équipe. C'est justement l'intérêt d'un portfolio — on voit ce qui est solide, et ce qui est encore en chantier.</p>
+        <p class="aside">La suite est sur la page <a href="projets.html">Projets</a>, avec ce que j'ai réellement eu à construire.</p>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2025-2027 - Martin Vincent | Blog</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot">
+        <p>© 2025–2027 Martin Vincent</p>
+        <p>Écrit et codé à la main. Le code vit sur <a href="https://github.com/mbavincent2607-stack/blog">GitHub</a>.</p>
+      </div>
     </div>
   </footer>
-
-  <script>
-    function showSkills() {
-      var skills = document.querySelector('.skills-list');
-      if (skills) skills.style.display = 'block';
-    }
-    document.getElementById('show-skills').addEventListener('click', function(e) {
-      e.preventDefault();
-      showSkills();
-    });
-    if (window.location.hash === '#skills') showSkills();
-  </script>
 </body>
 </html>
